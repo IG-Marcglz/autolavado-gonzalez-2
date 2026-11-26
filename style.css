@@ -61,7 +61,7 @@ span {
 }
 
 .logo {
-    font-size: 1.5rem;
+    font-size: 1.45rem;
     font-weight: 900;
     color: var(--text-main);
     text-decoration: none;
@@ -121,7 +121,6 @@ span {
     pointer-events: none;
 }
 
-/* Burbujas decorativas en el fondo */
 .hero-foam-bubbles span {
     position: absolute;
     border-radius: 50%;
@@ -356,7 +355,6 @@ span {
     transition: transform 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease;
 }
 
-/* Capa de espuma jabonosa y degradado sobre la foto del vehículo */
 .btn-foam::before {
     content: "";
     position: absolute;
@@ -370,7 +368,6 @@ span {
     transition: opacity 0.35s ease;
 }
 
-/* Burbujas extra de jabón activo */
 .foam-bubbles {
     position: absolute;
     inset: 0;
@@ -413,17 +410,14 @@ span {
     color: #050811;
 }
 
-/* Fondo 1: Sedán / Mazda bañado en espuma */
 .btn-foam-sedan {
     background: url('https://images.unsplash.com/photo-1607860108855-64acf2078ed9?auto=format&fit=crop&w=800&q=80') center 55%/cover no-repeat;
 }
 
-/* Fondo 2: Camioneta SUV bañada en espuma */
 .btn-foam-suv {
     background: url('https://images.unsplash.com/photo-1520340356584-f9917d1eea6f?auto=format&fit=crop&w=800&q=80') center 50%/cover no-repeat;
 }
 
-/* Fondo 3: Pick Up bañada en espuma */
 .btn-foam-pickup {
     background: url('https://images.unsplash.com/photo-1605152276897-4f618f831968?auto=format&fit=crop&w=800&q=80') center 55%/cover no-repeat;
 }
